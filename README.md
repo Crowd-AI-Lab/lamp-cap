@@ -11,14 +11,15 @@ LaMP-Cap is intended for **non-commercial research only** and is released under 
 ## How to Cite?
 ---
 ```
-@article{ng2025lamp,
-  title={LaMP-Cap: Personalized Figure Caption Generation With Multimodal Figure Profiles},
-  author={Ng, 'Sam' Ho Yin and Hsu, Ting-Yao and Anantha Ramakrishnan, Aashish and Kveton, Branislav and Lipka, Nedim and Dernoncourt, Franck and Lee, Dongwon and Yu, Tong and Kim, Sungchul and Rossi, Ryan A and Huang, 'Kenneth' Ting-hao},
-  journal={arXiv preprint arXiv:2506.06561},
-  year={2025}
+@inproceedings{ng2025lamp,
+  title= "LaMP-Cap: Personalized Figure Caption Generation With Multimodal Figure Profiles",
+  author= "Ng, 'Sam' Ho Yin and Hsu, Ting-Yao and Anantha Ramakrishnan, Aashish and Kveton, Branislav and Lipka, Nedim and Dernoncourt, Franck and Lee, Dongwon and Yu, Tong and Kim, Sungchul and Rossi, Ryan A and Huang, 'Kenneth' Ting-hao",
+  booktitle = "Findings of the Association for Computational Linguistics: EMNLP 2025",
+  month = nov,
+  year = "2025"
 }
 ```
-
+Note: The paper is acepted to EMNLP 2025 Findings. The final BibTeX citation will be available upon publication. In the meantime, please cite the [pre-print version](https://arxiv.org/abs/2506.06561).
 
 ## Dataset Description
 ---
